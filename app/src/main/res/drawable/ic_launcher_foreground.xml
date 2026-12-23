@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Shalatku launcher icon foreground: a crescent moon with a small star accent,
+     centered in the adaptive-icon safe zone (dp 18..90 of a 108x108 canvas).
+     Gold (UII brand color #FFCD3C) on the blue (#0A379D) background, matching
+     UII's own shield emblem (gold emblem on a blue field); see
+     docs/ASSET_ATTRIBUTION.md for the sourced logo and brand color references. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFCD3C"
+        android:pathData="M58,30 A26,26 0 1,0 76,62 A21,21 0 1,1 58,30 Z" />
+    <path
+        android:fillColor="#FFCD3C"
+        android:pathData="M76,28 L77.9,33.4 L83.6,33.5 L79,37 L80.7,42.5 L76,39.2 L71.3,42.5 L73,37 L68.4,33.5 L74.1,33.4 Z" />
+</vector>
